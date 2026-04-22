@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+nltk
+sentence-transformers
+umap-learn
+hdbscan
+openai
+dotenv
